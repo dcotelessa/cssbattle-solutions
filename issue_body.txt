@@ -1,20 +1,20 @@
 ### Date
 
-Nov 27, 2026
+Nov 29, 2026
 
 ### CSS Solution(s)
 
 ```css
-<style>&{corner-shape:notch}*{margin:60 120;outline:5vw solid#411C56;border-radius:5lh 0 0 5lh var(--t,/25px 0 0 25px);background:#F2EAA8;*{margin:63 0 57 130;--t:
+<style>*{margin:75 125;background:#222730;color:B1B34C;rotate:45deg;border-radius:2in var(--t,2in 0);box-shadow:inset 0 2in;*{margin:55;box-shadow:0-15ch,0 15ch;--t:
 ```
 
 ### Comparison Images
 
-<img width="867" height="534" alt="Screenshot 2026-11-27 at 1 18 38 PM" src="https://github.com/user-attachments/assets/20294aa4-959b-4306-baba-ed14ab5d04f3" />
+<img width="876" height="542" alt="Screenshot 2026-11-29 at 1 36 57 AM" src="https://github.com/user-attachments/assets/1fcf8ca9-fd2f-47b9-854d-393c588f85ab" />
 
 ### Additional Notes (Optional)
 
-T-Shirt.
+Green Pig.
 
 ### Confirmation
 

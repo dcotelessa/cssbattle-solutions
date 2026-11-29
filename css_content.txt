@@ -1,1 +1,1 @@
-<style>&{corner-shape:notch}*{margin:60 120;outline:5vw solid#411C56;border-radius:5lh 0 0 5lh var(--t,/25px 0 0 25px);background:#F2EAA8;*{margin:63 0 57 130;--t:
+<style>*{margin:75 125;background:#222730;color:B1B34C;rotate:45deg;border-radius:2in var(--t,2in 0);box-shadow:inset 0 2in;*{margin:55;box-shadow:0-15ch,0 15ch;--t:
