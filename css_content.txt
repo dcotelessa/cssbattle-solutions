@@ -1,1 +1,1 @@
-<p><p><style>&{background:#0B1E41;border-block:5vw solid;color:8D3F63;margin:74 85 73;p{+p{scale:-1}margin:17 15-19;height:40;border-inline:87px solid;clip-path:circle(100%at 50%336%
+<style>*{border:solid;color:B0BFDA;background:#DCD281;border-width:var(--t,50 100);*{margin:0 60 0 0;color:323A6F;--t:40 40 0 0
