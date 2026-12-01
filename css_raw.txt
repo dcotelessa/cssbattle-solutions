@@ -1,4 +1,4 @@
 
 ```css
-<style>*{margin:75 125;background:#222730;color:B1B34C;rotate:45deg;border-radius:2in var(--t,2in 0);box-shadow:inset 0 2in;*{margin:55;box-shadow:0-15ch,0 15ch;--t:
+<p><p><style>&{background:#0B1E41;border-block:5vw solid;color:8D3F63;margin:74 85 73;p{+p{scale:-1}margin:17 15-19;height:40;border-inline:87px solid;clip-path:circle(100%at 50%336%
 ```
