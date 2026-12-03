@@ -1,1 +1,1 @@
-<style>*{border:solid;color:B0BFDA;background:#DCD281;border-width:var(--t,50 100);*{margin:0 60 0 0;color:323A6F;--t:40 40 0 0
+<style>*{background:image(#FCFCFC)0%36%/1%50vw space#823D3D;border-inline:solid 75pt#C9B37B;*{margin:90-40 50
