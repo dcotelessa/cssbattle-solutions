@@ -1,4 +1,4 @@
 
 ```css
-<style>*{background:image(#FCFCFC)0%36%/1%50vw space#823D3D;border-inline:solid 75pt#C9B37B;*{margin:90-40 50
+<style>&{border:11q solid#DB5EAD}*{margin:55 105;background:#492FB0;border-radius:0 0 0 50vh/0 0 0 50vh;corner-shape:notch;*{margin:0 0 10 10;background:#fff
 ```

@@ -1,20 +1,20 @@
 ### Date
 
-Dec 2, 2026
+Dec 3, 2026
 
 ### CSS Solution(s)
 
 ```css
-<style>*{background:image(#FCFCFC)0%36%/1%50vw space#823D3D;border-inline:solid 75pt#C9B37B;*{margin:90-40 50
+<style>&{border:11q solid#DB5EAD}*{margin:55 105;background:#492FB0;border-radius:0 0 0 50vh/0 0 0 50vh;corner-shape:notch;*{margin:0 0 10 10;background:#fff
 ```
 
 ### Comparison Images
 
-<img width="876" height="464" alt="Screenshot 2026-12-02 at 7 53 40 PM" src="https://github.com/user-attachments/assets/d0b64a5a-45bd-4c0d-8a63-0ece40c373c8" />
+<img width="872" height="533" alt="Screenshot 2026-12-02 at 8 18 20 PM" src="https://github.com/user-attachments/assets/d31ea3bf-0eb8-49db-a232-d8a4fa9938e7" />
 
 ### Additional Notes (Optional)
 
-Dumbbell.
+L-Bracket.
 
 ### Confirmation
 
