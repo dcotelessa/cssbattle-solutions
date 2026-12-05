@@ -1,1 +1,1 @@
-<style>&{border:11q solid#DB5EAD}*{margin:55 105;background:#492FB0;border-radius:0 0 0 50vh/0 0 0 50vh;corner-shape:notch;*{margin:0 0 10 10;background:#fff
+<style>&{*{margin:35 185;background:#C46161;border-block:5ch solid#DFDCA3}background:radial-gradient(1q,#C46161 5ch,#DFDCA3 0 90q,#474141 0 115px,#DFDCA3

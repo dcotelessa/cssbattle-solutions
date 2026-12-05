@@ -1,20 +1,20 @@
 ### Date
 
-Dec 3, 2026
+Dec 4, 2026
 
 ### CSS Solution(s)
 
 ```css
-<style>&{border:11q solid#DB5EAD}*{margin:55 105;background:#492FB0;border-radius:0 0 0 50vh/0 0 0 50vh;corner-shape:notch;*{margin:0 0 10 10;background:#fff
+<style>&{*{margin:35 185;background:#C46161;border-block:5ch solid#DFDCA3}background:radial-gradient(1q,#C46161 5ch,#DFDCA3 0 90q,#474141 0 115px,#DFDCA3
 ```
 
 ### Comparison Images
 
-<img width="872" height="533" alt="Screenshot 2026-12-02 at 8 18 20 PM" src="https://github.com/user-attachments/assets/d31ea3bf-0eb8-49db-a232-d8a4fa9938e7" />
+<img width="877" height="529" alt="Screenshot 2026-12-03 at 6 29 07 PM" src="https://github.com/user-attachments/assets/18ea89d8-c44c-4285-a244-69df904a699b" />
 
 ### Additional Notes (Optional)
 
-L-Bracket.
+Locked.
 
 ### Confirmation
 
