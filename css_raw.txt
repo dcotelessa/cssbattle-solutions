@@ -1,4 +1,4 @@
 
 ```css
-<style>&{*{margin:35 185;background:#C46161;border-block:5ch solid#DFDCA3}background:radial-gradient(1q,#C46161 5ch,#DFDCA3 0 90q,#474141 0 115px,#DFDCA3
+<style>*{background:image(#3a2568)0/3px 2px space#9d92c8;*{zoom:50;margin:.2;border-image:image(#9d92c8)4/.8px
 ```

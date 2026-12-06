@@ -1,20 +1,20 @@
 ### Date
 
-Dec 4, 2026
+Dec 5, 2026
 
 ### CSS Solution(s)
 
 ```css
-<style>&{*{margin:35 185;background:#C46161;border-block:5ch solid#DFDCA3}background:radial-gradient(1q,#C46161 5ch,#DFDCA3 0 90q,#474141 0 115px,#DFDCA3
+<style>*{background:image(#3a2568)0/3px 2px space#9d92c8;*{zoom:50;margin:.2;border-image:image(#9d92c8)4/.8px
 ```
 
 ### Comparison Images
 
-<img width="877" height="529" alt="Screenshot 2026-12-03 at 6 29 07 PM" src="https://github.com/user-attachments/assets/18ea89d8-c44c-4285-a244-69df904a699b" />
+<img width="871" height="450" alt="Screenshot 2026-12-05 at 6 37 09 PM" src="https://github.com/user-attachments/assets/891b27ed-ffd2-4947-a4c8-8a0a35b2988d" />
 
 ### Additional Notes (Optional)
 
-Locked.
+Four Way.
 
 ### Confirmation
 
