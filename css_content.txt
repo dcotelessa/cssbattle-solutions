@@ -1,1 +1,1 @@
-<style>&{outline:9in solid#1D2C3F}*{rotate:45deg;margin:90 140;background:#E3516E;*{margin:-90 50;background:#F5D6B4
+<style>&{margin:105 65;outline:9in solid#7E6293;background:#DE817E;*{margin:20 110;color:EBE77E;box-shadow:-5lh 0,5lh 0,0 0 0 5vw
