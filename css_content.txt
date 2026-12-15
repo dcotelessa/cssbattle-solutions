@@ -1,1 +1,1 @@
-<style>*{*{margin:75 125;font:75%/50 a}background:radial-gradient(5lh at 25ch 50vh,#2F434E 5%,#CF6939 0 139%,#F8B140
+<style>*{margin:40 30;background:#668884;border:solid#E3D696;border-width:var(--t,50 0);*{margin:-50 120;--t:0 20;background:radial-gradient(1q,#668884 5vw,#0000),linear-gradient(#668884 5pc,#E3D696 0)0 0/1%35vw

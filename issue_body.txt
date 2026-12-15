@@ -1,20 +1,20 @@
 ### Date
 
-Dec 14, 2026
+Dec 15, 2026
 
 ### CSS Solution(s)
 
 ```css
-<style>*{*{margin:75 125;font:75%/50 a}background:radial-gradient(5lh at 25ch 50vh,#2F434E 5%,#CF6939 0 139%,#F8B140
+<style>*{margin:40 30;background:#668884;border:solid#E3D696;border-width:var(--t,50 0);*{margin:-50 120;--t:0 20;background:radial-gradient(1q,#668884 5vw,#0000),linear-gradient(#668884 5pc,#E3D696 0)0 0/1%35vw
 ```
 
 ### Comparison Images
 
-<img width="874" height="421" alt="Screenshot 2026-12-14 at 10 08 09 PM" src="https://github.com/user-attachments/assets/53f031ef-767b-4b99-a6c7-9086b4c22946" />
+<img width="877" height="534" alt="Screenshot 2026-12-14 at 10 51 01 PM" src="https://github.com/user-attachments/assets/ea52a58a-ef4b-42be-ad23-43d4afbe07b1" />
 
 ### Additional Notes (Optional)
 
-Shark Fin.
+Pinwheel.
 
 ### Confirmation
 
