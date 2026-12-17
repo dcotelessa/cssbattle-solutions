@@ -1,20 +1,20 @@
 ### Date
 
-Dec 15, 2026
+Dec 16, 2026
 
 ### CSS Solution(s)
 
 ```css
-<style>*{margin:40 30;background:#668884;border:solid#E3D696;border-width:var(--t,50 0);*{margin:-50 120;--t:0 20;background:radial-gradient(1q,#668884 5vw,#0000),linear-gradient(#668884 5pc,#E3D696 0)0 0/1%35vw
+<style>&{background:#2F2F2F;color:D9D9D9;margin:30%30;border-top:64q dotted;*{margin:-36 155 6;rotate:45deg;box-shadow:-30vw 82q,82q -30vw,9q 9q
 ```
 
 ### Comparison Images
 
-<img width="877" height="534" alt="Screenshot 2026-12-14 at 10 51 01 PM" src="https://github.com/user-attachments/assets/ea52a58a-ef4b-42be-ad23-43d4afbe07b1" />
+<img width="869" height="460" alt="Screenshot 2026-12-16 at 4 34 52 PM" src="https://github.com/user-attachments/assets/66cdf6cb-0d0f-42c1-b559-a79c202d6c36" />
 
 ### Additional Notes (Optional)
 
-Pinwheel.
+Chestnuts.
 
 ### Confirmation
 

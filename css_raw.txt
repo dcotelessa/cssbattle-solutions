@@ -1,4 +1,4 @@
 
 ```css
-<style>*{margin:40 30;background:#668884;border:solid#E3D696;border-width:var(--t,50 0);*{margin:-50 120;--t:0 20;background:radial-gradient(1q,#668884 5vw,#0000),linear-gradient(#668884 5pc,#E3D696 0)0 0/1%35vw
+<style>&{background:#2F2F2F;color:D9D9D9;margin:30%30;border-top:64q dotted;*{margin:-36 155 6;rotate:45deg;box-shadow:-30vw 82q,82q -30vw,9q 9q
 ```
