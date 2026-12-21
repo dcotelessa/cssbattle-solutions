@@ -1,1 +1,1 @@
-<style>&{outline:2in solid#D62828}*{margin:65 165;border-radius:2in;background:conic-gradient(at 10px 74q,#FDF0D5 75%,var(--t,#D62828)0)0 53q/60px;*{--t:#FDF0D5;margin:10;rotate:90deg
+<style>*{background:radial-gradient(1q,#001219 32q,#CA6702)0-32q}&{margin:-94-24;border:9pc solid#E9D8A6;border-radius:174q;*{zoom:3;clip-path:polygon(36%40%,64%40%,77%96%,23%96%
