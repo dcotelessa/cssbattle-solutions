@@ -1,20 +1,20 @@
 ### Date
 
-Dec 22, 2026
+Dec 23, 2026
 
 ### CSS Solution(s)
 
 ```css
-<style>*{background:#C4B365}*{margin:130-80;width:80;border-radius:1in 1in 0 0;color:355070;box-shadow:70vw -5vw,30vw -5vw;*{margin:0 480;scale:-1
+<style>&{background:#E38F66;*{margin:130 180;border-radius:1in;color:fff;box-shadow:15vw 0 0 32q,0 0 0 32q#E38F66,inset 0 1in#2F2F2F,-15vw 0 0 32q
 ```
 
 ### Comparison Images
 
-<img width="875" height="528" alt="Screenshot 2026-12-21 at 10 27 19 PM" src="https://github.com/user-attachments/assets/f5fdf921-47e6-449a-967f-5e62f3bf38c1" />
+<img width="881" height="515" alt="Screenshot 2026-12-23 at 6 39 56 AM" src="https://github.com/user-attachments/assets/e1887b8b-f371-4d96-9697-eca4a49b0d0b" />
 
 ### Additional Notes (Optional)
 
-Wavelength.
+Eclipse.
 
 ### Confirmation
 
