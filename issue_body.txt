@@ -1,6 +1,6 @@
 ### Date
 
-Dec 26, 2026
+Dec 27, 2026
 
 ### CSS Solution(s)
 
@@ -10,11 +10,11 @@ Dec 26, 2026
 
 ### Comparison Images
 
-<img width="883" height="616" alt="Screenshot 2026-12-25 at 7 22 23 PM" src="https://github.com/user-attachments/assets/8d1172be-9ba8-4428-b31d-7db42d00327b" />
+<img width="866" height="530" alt="Screenshot 2026-12-27 at 4 51 46 PM" src="https://github.com/user-attachments/assets/def8bbde-e587-4c82-8720-2170f86d25d7" />
 
 ### Additional Notes (Optional)
 
-Bordered Square.
+Tic Tac Toe Layers.
 
 ### Confirmation
 
