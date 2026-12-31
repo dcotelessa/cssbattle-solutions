@@ -1,1 +1,1 @@
-<p><style>&{outline: 9in solid#1d1436}*{margin:40 90;border-radius: 9in;background:var(--t,0), conic-gradient(#1d1436 25%,var(--l, #61e8c4)0);*{margin:24;border:9pt solid#1d1436;--l:#f7f4ff;scale:-1;*{height:76;--l:#cb6182;--t:radial-gradient(1Q,#1d1436 15Q,#0000)
+<style>*{margin:20 80 55 45;*{--t:#ffc145,74Q,#1d4866}background:5ch 5ch fixed radial-gradient(1Q,var(--t,#f15b45,74Q,#db75
