@@ -1,1 +1,1 @@
-<style>*{margin:20 80 55 45;*{--t:#ffc145,74Q,#1d4866}background:5ch 5ch fixed radial-gradient(1Q,var(--t,#f15b45,74Q,#db75
+<img><img><style>&>*{background:#FBE8E0;*{padding:60;border-radius:50%0 50%50%;margin:82-42 0 62;background:radial-gradient(var(--t,#3B2C85 26%,#E0477D)0);+*{scale:-1;--t:#E0477D 26%,#3B2C85

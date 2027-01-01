@@ -1,20 +1,20 @@
 ### Date
 
-Dec 30, 2026
+Dec 31, 2026
 
 ### CSS Solution(s)
 
 ```css
-<style>*{margin:20 80 55 45;*{--t:#ffc145,74Q,#1d4866}background:5ch 5ch fixed radial-gradient(1Q,var(--t,#f15b45,74Q,#db75
+<img><img><style>&>*{background:#FBE8E0;*{padding:60;border-radius:50%0 50%50%;margin:82-42 0 62;background:radial-gradient(var(--t,#3B2C85 26%,#E0477D)0);+*{scale:-1;--t:#E0477D 26%,#3B2C85
 ```
 
 ### Comparison Images
 
-<img width="880" height="442" alt="Screenshot 2026-12-30 at 5 30 57 PM" src="https://github.com/user-attachments/assets/385466e0-9f8d-4858-8070-945b042fa2ee" />
+<img width="879" height="531" alt="Screenshot 2026-12-31 at 3 57 59 PM" src="https://github.com/user-attachments/assets/f4c24adc-1eed-4c45-9fec-67db6dcdf3f6" />
 
 ### Additional Notes (Optional)
 
-Transparent Square.
+Knobs.
 
 ### Confirmation
 
